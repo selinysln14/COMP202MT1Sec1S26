@@ -5,18 +5,18 @@ public class HtmlFormatter implements ReportFormatter {
     @Override
     public String formatHeader(String title) {
         // TODO: Return title wrapped in <h1> tags
-        return "";
+        return "<h1>header</h1>";
     }
 
     @Override
     public String formatBody(String content) {
         // TODO: Return content wrapped in <p> tags
-        return "";
+        return "<p>bodytext</p>";
     }
 
     @Override
     public String formatFooter(String footer) {
         // TODO: Return footer wrapped in <footer> tags
-        return "";
+        return "<footer>footer</footer>";
     }
 }

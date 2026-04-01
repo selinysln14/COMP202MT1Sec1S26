@@ -1,11 +1,23 @@
 package q1;
 
 
-public class SmartSpeaker extends Device {
+public class SmartSpeaker implements MusicPlayable, Switchable{
 
     @Override
     public void playMusic() {
         System.out.println("Playing music...");
+
+    }
+
+
+    @Override
+    public void turnOff() {
+        System.out.println("Turning off...");
+    }
+
+    @Override
+    public void turnOn() {
+        System.out.println("Turning on...");
     }
 
     // TODO:

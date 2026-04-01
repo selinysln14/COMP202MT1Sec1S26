@@ -4,7 +4,7 @@ package q1;
 
 
 
-public class SmartLight extends Device {
+public class SmartLight implements Switchable {
 
     // TODO:
     // 1. Apply ISP:
@@ -16,4 +16,14 @@ public class SmartLight extends Device {
     //      that it cannot support
     //
 
+
+    @java.lang.Override
+    public void turnOn() {
+        System.out.println("Turning on...");
+    }
+
+    @java.lang.Override
+    public void turnOff() {
+        System.out.println("Turning off...");
+    }
 }

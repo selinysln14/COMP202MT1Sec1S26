@@ -6,18 +6,22 @@ public class PlainTextFormatter implements ReportFormatter {
     @Override
     public String formatHeader(String title) {
         // TODO: Return the title prefixed with "TITLE: "
-        return "";
+        title = "TITLE: "+title;
+        return title;
     }
 
     @Override
     public String formatBody(String content) {
         // TODO: Return the body prefixed with "BODY: "
-        return "";
+        content= "BODY: "+content;
+        return content;
     }
 
     @Override
     public String formatFooter(String footer) {
         // TODO: Return the footer prefixed with "FOOTER: "
-        return "";
+       footer = "FOOTER: "+footer;
+
+        return footer;
     }
 }

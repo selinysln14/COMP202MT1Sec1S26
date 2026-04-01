@@ -2,12 +2,27 @@ package q1;
 
 
 
-public class SmartHomeController {
+public class SmartHomeController{
 
-    public void runDevice(SmartDevice device) {
-        device.turnOn();
-        device.playMusic();
+   // public void runDevice(SmartDevice device) {
+     //   device.turnOn();
+        //device.playMusic();
 
+    //}
+
+    public void playMusic(SmartSpeaker speaker){
+        speaker.playMusic();
+    }
+    public void setTempature(SmartDevice device){
+        device.setTemperature(12);
+    }
+
+    public void turnOn(SmartLight light){
+        light.turnOn();
+    }
+
+    public void turnOff(SmartLight light){
+        light.turnOff();
     }
 
     // TODO:
